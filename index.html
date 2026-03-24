@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="word.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="game-modal">
+        <div class="content">
+            <img id="modal-gif" src="#" alt="gif" style="max-width: 130px; margin-bottom: 20px;">
+            <h4 id="modal-title">Game Over</h4>
+            <p>The correct word was: <b id="modal-word">rainbow</b></p>
+            <button class="play-again">Play Again</button>
+        </div>
+    </div>
+    <div class="container">
+        <div class="emoji-box">
+            <img src="hangman-0.svg" id="hangman-img" alt="hangman" style="max-width: 200px;">
+            <h1>Hangman</h1>
+        </div>
+        <div class="game-box">
+            <h4 class="hint-text">
+                Hint:
+                <b>Loading...</b>
+            </h4>
+            <ul class="word-display"></ul>
+            <div class="input-display">
+                <input type="text" id="user-input" maxlength="1" placeholder="Type a letter..." autocomplete="off">
+            </div>
+            <h4 class="status-text">
+                <b></b>
+            </h4>
+        </div>
+    </div>
+</body>
+
+</html>
